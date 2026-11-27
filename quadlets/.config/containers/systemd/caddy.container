@@ -1,0 +1,15 @@
+[Container]
+Image=docker.io/library/caddy:2
+ContainerName=caddy
+
+Network=media.network
+Network=tool.network
+
+
+PublishPort=80:80
+PublishPort=443:443
+PublishPort=443:443/udp
+
+Volume=/opt/caddy/Caddyfile:/etc/caddy/Caddyfile:ro,Z
+Volume=/opt/caddy/data:/data:Z
+Volume=/opt/caddy/config:/config:Z
