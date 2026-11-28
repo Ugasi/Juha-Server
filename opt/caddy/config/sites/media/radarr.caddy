@@ -1,0 +1,3 @@
+radarr.home.arpa {
+    reverse_proxy radarr:7878
+}

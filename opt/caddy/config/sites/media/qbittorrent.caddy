@@ -1,0 +1,3 @@
+qbittorrent.home.arpa {
+    reverse_proxy qbittorrent:8080
+}

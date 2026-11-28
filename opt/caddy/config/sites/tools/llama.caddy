@@ -1,0 +1,3 @@
+llama.home.arpa {
+    reverse_proxy llama-cpp:8081
+}

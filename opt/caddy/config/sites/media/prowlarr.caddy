@@ -1,0 +1,3 @@
+prowlarr.home.arpa {
+    reverse_proxy prowlarr:9696
+}
