@@ -5,6 +5,7 @@ ContainerName=caddy
 Network=media.network
 Network=tool.network
 
+AddHost=host.containers.internal:host-gateway
 
 PublishPort=80:80
 PublishPort=443:443
