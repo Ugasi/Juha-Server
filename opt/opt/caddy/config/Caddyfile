@@ -1,1 +1,2 @@
-import sites/**/*.caddy
+import sites/media/*.caddy
+import sites/tools/*.caddy
