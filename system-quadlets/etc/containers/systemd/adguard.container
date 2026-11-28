@@ -15,8 +15,6 @@ PublishPort=53:53/tcp
 PublishPort=53:53/udp
 
 PublishPort=8082:80/tcp
-PublishPort=443:443/tcp
-PublishPort=443:443/udp
 PublishPort=3000:3000/tcp
 
 PublishPort=853:853/tcp
