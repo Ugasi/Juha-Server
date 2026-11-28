@@ -1,2 +1,6 @@
+{
+    local_certs
+}
+
 import sites/media/*.caddy
 import sites/tools/*.caddy
