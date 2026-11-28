@@ -12,4 +12,4 @@ PublishPort=443:443/udp
 
 Volume=/opt/caddy/config:/etc/caddy:ro
 Volume=/opt/caddy/data:/data
-Volume=/opt/caddy/config:/config
+Volume=/opt/caddy/runtime-config:/config
