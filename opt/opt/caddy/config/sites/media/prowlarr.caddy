@@ -1,3 +1,3 @@
-prowlarr.home.arpa {
+prowlarr.juhapalmu.com {
     reverse_proxy prowlarr:9696
 }
