@@ -1,0 +1,8 @@
+[Unit]
+Description=Build Caddy with Porkbun DNS plugin
+
+[Build]
+File=/opt/containers/caddy-porkbun/Containerfile
+ImageTag=localhost/caddy-porkbun:latest
+ContainerFile=Containerfile
+
