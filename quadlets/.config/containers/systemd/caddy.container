@@ -1,5 +1,5 @@
 [Container]
-Image=localhost/caddy-porkbun:latest
+Image=caddy.build
 ContainerName=caddy
 
 Network=media.network
