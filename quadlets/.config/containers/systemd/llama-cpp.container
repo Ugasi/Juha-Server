@@ -2,7 +2,7 @@
 Description=llama.cpp inference server
 
 [Container]
-Image=localhost/llama-server:pascal
+Image=llama-cpp.build
 ContainerName=llama-cpp
 Network=tool.network
 PublishPort=8081:8081

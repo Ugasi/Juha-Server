@@ -2,7 +2,7 @@
 Description=Build llama.cpp Pascal CUDA image
 
 [Build]
-ImageTag=localhost/llama-server:pascal
+ImageTag=localhost/llama-capp:pascal
 File=Containerfile
 SetWorkingDirectory=/opt/containers/llama-cpp-pascal
 
