@@ -1,0 +1,11 @@
+[Unit]
+Description=Build llama.cpp Pascal CUDA image
+
+[Build]
+ImageTag=localhost/llama-server:pascal
+File=Containerfile
+SetWorkingDirectory=/opt/containers/llama-cpp-pascal
+
+[Service]
+TimeoutStartSec=3600
+
