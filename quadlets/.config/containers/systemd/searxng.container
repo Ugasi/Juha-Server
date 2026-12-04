@@ -1,0 +1,19 @@
+[Unit]
+Description=SearXNG Web Search Engine
+
+[Container]
+Image=docker.io/searxng/searxng:latest
+ContainerName=searxng
+Network=tool.network
+AutoUpdate=registry
+Environment=TZ=Europe/Helsinki
+
+Volume=%h/.config/%N:/var/lib/searxng
+PublishPort=8083:8080
+
+[Service]
+Restart=always
+ConfigurationDirectory=%N
+
+[Install]
+WantedBy=default.target

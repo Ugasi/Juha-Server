@@ -1,0 +1,3 @@
+search.juhapalmu.com {
+    reverse_proxy searxng:8083
+}
