@@ -9,7 +9,7 @@ PublishPort=8081:8081
 Volume=%h/models:/models:ro
 AddDevice=nvidia.com/gpu=all
 SecurityLabelDisable=true
-Exec=-m /models/Spark-X2.6-4B/Spark-X2.6-4B-Q6_K.gguf --host 0.0.0.0 --port 8081 -c 4096 -n 2048 -ngl 99 --jinja
+Exec=-m /models/Spark-X2.6-4B/Spark-X2.6-4B-Q6_K.gguf --host 0.0.0.0 --port 8081 -c 8192 -n 2048 -ngl 99 --jinja
 
 [Service]
 #Restart=on-failure
