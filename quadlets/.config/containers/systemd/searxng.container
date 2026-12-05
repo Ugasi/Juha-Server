@@ -1,4 +1,3 @@
-
 [Unit]
 Description=SearXNG Web Search Engine
 
@@ -18,6 +17,9 @@ PublishPort=8083:8080
 [Service]
 Restart=always
 TimeoutStartSec=900
+
+ExecStartPre=/usr/bin/mkdir -p %h/.config/%N/config
+ExecStartPre=/usr/bin/mkdir -p %h/.config/%N/lib
 
 [Install]
 WantedBy=default.target
