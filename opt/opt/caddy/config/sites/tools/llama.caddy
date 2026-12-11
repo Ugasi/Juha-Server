@@ -1,3 +1,0 @@
-ai.juhapalmu.com {
-    reverse_proxy llama-cpp:8081
-}

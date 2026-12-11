@@ -1,0 +1,3 @@
+ai.juhapalmu.com {
+    reverse_proxy ai:8081
+}

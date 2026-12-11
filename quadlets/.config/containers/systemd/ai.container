@@ -1,9 +1,9 @@
 [Unit]
-Description=llama.cpp inference server
+Description=Local AI inference server
 
 [Container]
-Image=llama-cpp.build
-ContainerName=llama-cpp
+Image=ai.build
+ContainerName=ai
 Network=tool.network
 PublishPort=8081:8081
 Volume=%h/models:/models:ro
