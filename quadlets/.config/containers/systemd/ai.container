@@ -12,7 +12,7 @@ SecurityLabelDisable=true
 Exec=-m /models/granite-4.1-3b/granite-4.1-3b-Q6_K.gguf --host 0.0.0.0 --port 8081 -c 32768 -n 4096 -ngl 99 --jinja -ctk q8_0 -ctv q8_0
 
 [Service]
-#Restart=on-failure
+Restart=on-failure
 TimeoutStartSec=900
 
 [Install]
