@@ -10,10 +10,10 @@ AutoUpdate=registry
 Environment=PUID=1000
 Environment=PGID=1000
 Environment=TZ=Europe/Helsinki
-Environment=NVIDIA_DRIVER_CAPABILITIES=comp
+Environment=NVIDIA_DRIVER_CAPABILITIES=all
 Volume=%h/.config/%N:/config
-Volume=/srv/share/Content/Series:/data/tvshows
-Volume=/srv/share/Content/Movies:/data/movies
+Volume=/srv/share/Content/Series:/data/tvshows:ro
+Volume=/srv/share/Content/Movies:/data/movies:ro
 PublishPort=8096:8096
 
 [Service]
