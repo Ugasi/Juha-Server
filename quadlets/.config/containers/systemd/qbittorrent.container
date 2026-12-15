@@ -3,7 +3,7 @@ Description=qBittorrent
 
 [Container]
 Image=lscr.io/linuxserver/qbittorrent:latest
-ContainerName=qBittorrent
+ContainerName=qbittorrent
 Network=media.network
 AutoUpdate=registry
 Environment=PUID=1000
