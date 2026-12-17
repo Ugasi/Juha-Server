@@ -9,8 +9,8 @@ AutoUpdate=registry
 
 Environment=TZ=Europe/Helsinki
 
-Volume=%h/.config/%N:/etc/searxng:Z
-Volume=%h/.local/state/%N:/var/lib/searxng:Z
+Volume=%h/.config/%N:/etc/searxng
+Volume=%h/.local/state/%N:/var/lib/searxng
 
 PublishPort=8083:8080
 
