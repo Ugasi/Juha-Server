@@ -11,6 +11,11 @@ Environment=PGID=1000
 Environment=TZ=Europe/Helsinki
 Volume=%h/.config/%N:/config
 Volume=%h/.config/calibre/Calibre Library:/data:ro
+HealthCmd=curl -fsS http://localhost:5000/
+HealthInterval=30s
+HealthRetries=3
+HealthStartPeriod=60s
+HealthOnFailure=kill
 
 [Service]
 Restart=always
