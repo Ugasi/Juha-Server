@@ -1,0 +1,3 @@
+kavita.juhapalmu.com {
+    reverse_proxy kavita:5000
+}

@@ -1,0 +1,21 @@
+[Unit]
+Description=Kavita
+
+[Container]
+Image=lscr.io/linuxserver/kavita:latest
+ContainerName=kavita
+Network=media.network
+AutoUpdate=registry
+Environment=PUID=1000
+Environment=PGID=1000
+Environment=TZ=Europe/Helsinki
+Volume=%h/.config/%N:/config
+Volume=%h/.config/calibre/Calibre Library:/data:ro
+PublishPort=5000:5000
+
+[Service]
+Restart=always
+ConfigurationDirectory=%N
+
+[Install]
+WantedBy=default.target
