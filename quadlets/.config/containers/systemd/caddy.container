@@ -6,7 +6,7 @@ After=network-online.target
 [Container]
 Image=caddy.build
 ContainerName=caddy
-AutoUpdate=registry
+AutoUpdate=local
 
 Network=media.network
 Network=tool.network
