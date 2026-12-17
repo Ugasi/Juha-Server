@@ -11,6 +11,11 @@ Volume=%h/models:/models:ro
 AddDevice=nvidia.com/gpu=all
 SecurityLabelDisable=true
 Exec=-m /models/granite-4.1-3b/granite-4.1-3b-Q6_K.gguf --host 0.0.0.0 --port 8081 -c 32768 -n 4096 -ngl 99 --jinja -ctk q8_0 -ctv q8_0
+HealthCmd=curl -fsS http://localhost:8081/health
+HealthInterval=30s
+HealthRetries=3
+HealthStartPeriod=600s
+HealthOnFailure=kill
 
 [Service]
 Restart=on-failure
