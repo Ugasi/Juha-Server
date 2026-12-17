@@ -10,6 +10,7 @@ Environment=PUID=1000
 Environment=PGID=1000
 Environment=TZ=Europe/Helsinki
 Environment=SELKIES_UI_SHOW_SIDEBAR=false|locked
+Environment=SELKIES_DESKTOP=false|locked
 Volume=%h/.config/%N:/config
 Volume=/srv/share/Content/Books:/books
 ShmSize=1gb
