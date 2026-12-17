@@ -12,10 +12,10 @@ Environment=TZ=Europe/Helsinki
 Volume=%h/.config/%N:/config
 Volume=/srv/share/Content/Movies:/movies
 Volume=/srv/share/Downloads:/downloads
-PublishPort=7878:7878
 
 [Service]
 Restart=always
+RestartSec=5
 ConfigurationDirectory=%N
 
 [Install]

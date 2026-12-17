@@ -25,6 +25,7 @@ Volume=/opt/caddy/runtime-config:/config
 
 [Service]
 Restart=always
+RestartSec=5
 
 [Install]
 WantedBy=default.target

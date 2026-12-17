@@ -14,10 +14,10 @@ Environment=NVIDIA_DRIVER_CAPABILITIES=all
 Volume=%h/.config/%N:/config
 Volume=/srv/share/Content/Series:/data/tvshows:ro
 Volume=/srv/share/Content/Movies:/data/movies:ro
-PublishPort=8096:8096
 
 [Service]
 Restart=always
+RestartSec=5
 ConfigurationDirectory=%N
 
 [Install]

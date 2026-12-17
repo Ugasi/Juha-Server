@@ -29,6 +29,7 @@ PublishPort=5443:5443/udp
 
 [Service]
 Restart=always
+RestartSec=5
 ConfigurationDirectory=%N
 
 [Install]

@@ -6,7 +6,6 @@ Image=ai.build
 ContainerName=ai
 AutoUpdate=local
 Network=tool.network
-PublishPort=8081:8081
 Volume=%h/models:/models:ro
 AddDevice=nvidia.com/gpu=all
 SecurityLabelDisable=true
@@ -14,6 +13,7 @@ Exec=-m /models/granite-4.1-3b/granite-4.1-3b-Q6_K.gguf --host 0.0.0.0 --port 80
 
 [Service]
 Restart=on-failure
+RestartSec=5
 TimeoutStartSec=900
 
 [Install]

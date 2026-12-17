@@ -11,10 +11,10 @@ Environment=PGID=1000
 Environment=TZ=Europe/Helsinki
 Volume=%h/.config/%N:/config
 Volume=%h/.config/calibre/Calibre Library:/data:ro
-PublishPort=5000:5000
 
 [Service]
 Restart=always
+RestartSec=5
 ConfigurationDirectory=%N
 
 [Install]

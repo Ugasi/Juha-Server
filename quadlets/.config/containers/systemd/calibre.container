@@ -14,10 +14,10 @@ Environment=SELKIES_DESKTOP=false|locked
 Volume=%h/.config/%N:/config
 Volume=/srv/share/Content/Books:/books
 ShmSize=1gb
-PublishPort=8084:8080
 
 [Service]
 Restart=always
+RestartSec=5
 ConfigurationDirectory=%N
 
 [Install]

@@ -12,10 +12,10 @@ Environment=TZ=Europe/Helsinki
 Volume=%h/.config/%N:/config
 Volume=/srv/share/Content/Series:/tv
 Volume=/srv/share/Downloads:/downloads
-PublishPort=8989:8989
 
 [Service]
 Restart=always
+RestartSec=5
 ConfigurationDirectory=%N
 
 [Install]

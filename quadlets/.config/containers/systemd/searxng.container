@@ -12,10 +12,9 @@ Environment=TZ=Europe/Helsinki
 Volume=%h/.config/%N:/etc/searxng
 Volume=%h/.local/state/%N:/var/lib/searxng
 
-PublishPort=8083:8080
-
 [Service]
 Restart=always
+RestartSec=5
 ConfigurationDirectory=%N
 StateDirectory=%N
 
