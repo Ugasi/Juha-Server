@@ -11,7 +11,7 @@ Environment=TZ=Europe/Helsinki
 
 Volume=%h/.config/%N:/etc/searxng
 Volume=%h/.local/state/%N:/var/lib/searxng
-HealthCmd=python3 -c "import urllib.request; urllib.request.urlopen('http://localhost:8080/healthz', timeout=5)"
+HealthCmd=wget -q -T 5 -O /dev/null http://localhost:8080/healthz
 HealthInterval=30s
 HealthRetries=3
 HealthStartPeriod=30s
