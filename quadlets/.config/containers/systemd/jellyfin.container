@@ -14,6 +14,11 @@ Environment=NVIDIA_DRIVER_CAPABILITIES=all
 Volume=%h/.config/%N:/config
 Volume=/srv/share/Content/Series:/data/tvshows:ro
 Volume=/srv/share/Content/Movies:/data/movies:ro
+HealthCmd=curl -fsS http://localhost:8096/health
+HealthInterval=30s
+HealthRetries=3
+HealthStartPeriod=60s
+HealthOnFailure=kill
 
 [Service]
 Restart=always
