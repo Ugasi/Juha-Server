@@ -12,6 +12,11 @@ Environment=TZ=Europe/Helsinki
 Volume=%h/.config/%N:/config
 Volume=/srv/share/Content/Series:/tv
 Volume=/srv/share/Downloads:/downloads
+HealthCmd=curl -fsS http://localhost:8989/ping
+HealthInterval=30s
+HealthRetries=3
+HealthStartPeriod=60s
+HealthOnFailure=kill
 
 [Service]
 Restart=always
