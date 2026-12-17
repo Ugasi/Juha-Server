@@ -6,6 +6,7 @@ Image=ai.build
 ContainerName=ai
 AutoUpdate=local
 Network=tool.network
+Environment=TZ=Europe/Helsinki
 Volume=%h/models:/models:ro
 AddDevice=nvidia.com/gpu=all
 SecurityLabelDisable=true

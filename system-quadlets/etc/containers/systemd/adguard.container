@@ -8,6 +8,7 @@ After=network-online.target
 ContainerName=adguardhome
 Image=docker.io/adguard/adguardhome:latest
 AutoUpdate=registry
+Environment=TZ=Europe/Helsinki
 
 Volume=/etc/adguardhome:/opt/adguardhome/conf
 Volume=/var/lib/adguardhome:/opt/adguardhome/work
