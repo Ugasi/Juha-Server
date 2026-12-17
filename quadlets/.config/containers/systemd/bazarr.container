@@ -12,6 +12,11 @@ Environment=TZ=Europe/Helsinki
 Volume=%h/.config/%N:/config
 Volume=/srv/share/Content/Series:/tv
 Volume=/srv/share/Content/Movies:/movies
+HealthCmd=curl -fsS http://localhost:6767/
+HealthInterval=30s
+HealthRetries=3
+HealthStartPeriod=60s
+HealthOnFailure=kill
 
 [Service]
 Restart=always
