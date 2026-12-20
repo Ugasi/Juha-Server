@@ -1,7 +1,7 @@
 [Unit]
-Description=Build Caddy with Porkbun DNS plugin
+Description=Build Caddy with Cloudflare DNS plugin
 
 [Build]
-ImageTag=localhost/caddy-porkbun:latest
+ImageTag=localhost/caddy-custom:latest
 File=Containerfile
-SetWorkingDirectory=/opt/containers/caddy-porkbun
+SetWorkingDirectory=/opt/containers/caddy-custom
