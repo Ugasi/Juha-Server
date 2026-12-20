@@ -11,7 +11,7 @@ Environment=APP_URL=https://monitoring.juhapalmu.com
 
 PublishPort=8090:8090
 
-Volume=%h/.local/share/beszel:/beszel_data
+Volume=%h/.config/%N:/beszel_data
 
 HealthCmd=/beszel health --url http://localhost:8090
 HealthInterval=120s
@@ -21,7 +21,7 @@ HealthTimeout=5s
 [Service]
 Restart=always
 RestartSec=5
-StateDirectory=beszel
+ConfigurationDirectory=%N
 
 [Install]
 WantedBy=default.target
