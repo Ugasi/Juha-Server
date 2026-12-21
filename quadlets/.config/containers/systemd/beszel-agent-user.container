@@ -1,0 +1,25 @@
+[Unit]
+Description=Beszel Monitoring Agent (rootless)
+Wants=network-online.target
+After=network-online.target
+
+[Container]
+Image=docker.io/henrygd/beszel-agent:latest
+ContainerName=beszel-agent-user
+Network=host
+AutoUpdate=registry
+Environment=TZ=Europe/Helsinki
+Environment=LISTEN=/beszel_socket/beszel-user.sock
+Environment=HUB_URL=http://localhost:8090
+
+Volume=/run/user/1000/podman/podman.sock:/run/user/1000/podman/podman.sock:ro
+Volume=%h/.local/state/%N:/var/lib/beszel-agent
+Volume=/etc/beszel_socket:/beszel_socket
+
+[Service]
+Restart=always
+RestartSec=5
+StateDirectory=%N
+
+[Install]
+WantedBy=default.target
