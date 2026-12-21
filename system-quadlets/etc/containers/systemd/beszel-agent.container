@@ -11,9 +11,9 @@ AutoUpdate=registry
 Environment=TZ=Europe/Helsinki
 Environment=LISTEN=/beszel_socket/beszel.sock
 Environment=HUB_URL=http://localhost:8090
+Environment=DOCKER_HOST=unix:///run/podman/podman.sock
 EnvironmentFile=/etc/%N/agent.env
 
-Volume=/run/user/1000/podman/podman.sock:/run/user/1000/podman/podman.sock
 Volume=/run/podman/podman.sock:/run/podman/podman.sock:ro
 Volume=/var/lib/%N:/var/lib/beszel-agent
 Volume=/etc/beszel_socket:/beszel_socket
