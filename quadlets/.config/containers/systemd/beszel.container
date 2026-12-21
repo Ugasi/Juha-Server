@@ -12,6 +12,7 @@ Environment=APP_URL=https://monitoring.juhapalmu.com
 PublishPort=8090:8090
 
 Volume=%h/.config/%N:/beszel_data
+Volume=/etc/beszel_socket:/beszel_socket
 
 HealthCmd=/beszel health --url http://localhost:8090
 HealthInterval=120s
