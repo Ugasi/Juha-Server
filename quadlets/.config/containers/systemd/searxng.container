@@ -2,10 +2,9 @@
 Description=SearXNG Web Search Engine
 
 [Container]
-Image=docker.io/searxng/searxng:latest
+Image=docker.io/searxng/searxng:2026.12.4-e734a72f5
 ContainerName=searxng
 Network=tool.network
-AutoUpdate=registry
 
 Environment=TZ=Europe/Helsinki
 
