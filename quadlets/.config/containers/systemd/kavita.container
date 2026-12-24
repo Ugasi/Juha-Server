@@ -2,10 +2,9 @@
 Description=Kavita
 
 [Container]
-Image=lscr.io/linuxserver/kavita:latest
+Image=lscr.io/linuxserver/kavita:v0.9.2-ls137
 ContainerName=kavita
 Network=media.network
-AutoUpdate=registry
 Environment=PUID=1000
 Environment=PGID=1000
 Environment=TZ=Europe/Helsinki
