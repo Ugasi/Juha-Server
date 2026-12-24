@@ -2,10 +2,9 @@
 Description=Radarr
 
 [Container]
-Image=lscr.io/linuxserver/radarr:latest
+Image=lscr.io/linuxserver/radarr:6.2.1.10461-ls305
 ContainerName=radarr
 Network=media.network
-AutoUpdate=registry
 Environment=PUID=1000
 Environment=PGID=1000
 Environment=TZ=Europe/Helsinki
