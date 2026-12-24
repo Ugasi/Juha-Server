@@ -2,10 +2,9 @@
 Description=Prowlarr
 
 [Container]
-Image=lscr.io/linuxserver/prowlarr:latest
+Image=lscr.io/linuxserver/prowlarr:2.4.0.5397-ls149
 ContainerName=prowlarr
 Network=media.network
-AutoUpdate=registry
 Environment=PUID=1000
 Environment=PGID=1000
 Environment=TZ=Europe/Helsinki
