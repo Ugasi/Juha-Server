@@ -2,10 +2,9 @@
 Description=Sonarr
 
 [Container]
-Image=lscr.io/linuxserver/sonarr:latest
+Image=lscr.io/linuxserver/sonarr:4.0.17.2952-ls314
 ContainerName=sonarr
 Network=media.network
-AutoUpdate=registry
 Environment=PUID=1000
 Environment=PGID=1000
 Environment=TZ=Europe/Helsinki
