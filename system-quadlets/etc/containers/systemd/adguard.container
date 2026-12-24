@@ -6,8 +6,7 @@ After=network-online.target
 
 [Container]
 ContainerName=adguardhome
-Image=docker.io/adguard/adguardhome:latest
-AutoUpdate=registry
+Image=docker.io/adguard/adguardhome:v1.0.2
 Environment=TZ=Europe/Helsinki
 
 Volume=/etc/adguardhome:/opt/adguardhome/conf
