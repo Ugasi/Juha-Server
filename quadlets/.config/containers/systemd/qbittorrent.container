@@ -2,7 +2,7 @@
 Description=qBittorrent
 
 [Container]
-Image=lscr.io/linuxserver/qbittorrent:5.2.1_v2.0.13-ls460
+Image=lscr.io/linuxserver/qbittorrent:5.3.0_v2.1.2-ls487
 ContainerName=qbittorrent
 Network=media.network
 Environment=PUID=1000
