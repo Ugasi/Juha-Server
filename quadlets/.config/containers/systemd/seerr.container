@@ -2,7 +2,7 @@
 Description=Seerr
 
 [Container]
-Image=docker.io/seerr/seerr:v3.0.1
+Image=docker.io/seerr/seerr:v3.5.2
 ContainerName=seerr
 Network=media.network
 UserNS=keep-id
