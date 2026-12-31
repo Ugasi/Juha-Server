@@ -1,0 +1,3 @@
+seerr.juhapalmu.com {
+    reverse_proxy seerr:5055
+}

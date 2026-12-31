@@ -1,0 +1,22 @@
+[Unit]
+Description=Seerr
+
+[Container]
+Image=docker.io/seerr/seerr:v3.0.1
+ContainerName=seerr
+Network=media.network
+Environment=TZ=Europe/Helsinki
+Volume=%h/.config/%N:/app/config
+HealthCmd=wget --no-verbose --tries=1 --spider http://localhost:5055/api/v1/status
+HealthInterval=30s
+HealthRetries=3
+HealthStartPeriod=60s
+HealthOnFailure=kill
+
+[Service]
+Restart=always
+RestartSec=5
+ConfigurationDirectory=%N
+
+[Install]
+WantedBy=default.target
