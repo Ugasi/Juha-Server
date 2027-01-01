@@ -2,7 +2,7 @@
 Description=Prowlarr
 
 [Container]
-Image=lscr.io/linuxserver/prowlarr:2.4.0.5397-ls149
+Image=lscr.io/linuxserver/prowlarr:3.2.1.5871-ls175
 ContainerName=prowlarr
 Network=media.network
 Environment=PUID=1000
