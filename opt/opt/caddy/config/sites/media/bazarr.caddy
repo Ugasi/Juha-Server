@@ -1,3 +1,3 @@
-bazarr.juhapalmu.com {
+bazarr.{$DOMAIN} {
     reverse_proxy bazarr:6767
 }

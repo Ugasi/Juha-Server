@@ -1,3 +1,3 @@
-jellyfin.juhapalmu.com {
+jellyfin.{$DOMAIN} {
     reverse_proxy jellyfin:8096
 }

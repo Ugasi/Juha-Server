@@ -22,6 +22,7 @@ PublishPort=443:443
 PublishPort=443:443/udp
 
 EnvironmentFile=%h/.config/caddy/cloudflare.env
+EnvironmentFile=%h/.config/caddy/caddy.env
 
 Volume=/opt/caddy/config:/etc/caddy:ro
 Volume=/opt/caddy/data:/data

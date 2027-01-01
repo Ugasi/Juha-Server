@@ -1,3 +1,3 @@
-calibre.juhapalmu.com {
+calibre.{$DOMAIN} {
     reverse_proxy calibre:8080
 }
