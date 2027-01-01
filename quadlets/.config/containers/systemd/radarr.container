@@ -2,7 +2,7 @@
 Description=Radarr
 
 [Container]
-Image=lscr.io/linuxserver/radarr:6.2.1.10461-ls305
+Image=lscr.io/linuxserver/radarr:7.1.2.11103-ls333
 ContainerName=radarr
 Network=media.network
 Environment=PUID=1000
